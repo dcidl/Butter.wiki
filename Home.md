@@ -6,7 +6,7 @@
 * 角色
 	* [Animay](https://github.com/dcidl/Butter/wiki/Animay)
 	* [Aurorie](https://github.com/dcidl/Butter/wiki/Aurorie)
-	* [Corpus]()
+	* [Corpus](https://github.com/dcidl/Butter/wiki/Corpus)
 	* [Lummy]()
 	* [Scatter]()
 
