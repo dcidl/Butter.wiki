@@ -1,9 +1,10 @@
+## [主页](https://github.com/dcidl/Butter/wiki)
 ## 设定
 * [背景](https://github.com/dcidl/Butter/wiki/Background)
 * 角色
 	* [Animay](https://github.com/dcidl/Butter/wiki/Animay)
 	* [Aurorie](https://github.com/dcidl/Butter/wiki/Aurorie)
-	* [Corpus]()
+	* [Corpus](https://github.com/dcidl/Butter/wiki/Corpus)
 	* [Lummy]()
 	* [Scatter]()
 ## 故事大纲
