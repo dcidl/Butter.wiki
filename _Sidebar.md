@@ -5,7 +5,7 @@
 	* [Animay](https://github.com/dcidl/Butter/wiki/Animay)
 	* [Aurorie](https://github.com/dcidl/Butter/wiki/Aurorie)
 	* [Corpus](https://github.com/dcidl/Butter/wiki/Corpus)
-	* [Lummy]()
+	* [Lummy](https://github.com/dcidl/Butter/wiki/Lummy)
 	* [Scatter]()
 ## 故事大纲
 * [Corpus线](https://github.com/dcidl/Butter/wiki/Corpus_StoryLine)
